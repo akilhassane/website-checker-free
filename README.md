@@ -2,6 +2,12 @@
 
 Checks the speed, search and quality basics of web pages. Each page gets a score from 0 to 100, the problems in plain English and how to fix them.
 
+## Done for you: US$70
+
+Prefer not to run it yourself? I check one website (up to 3 pages) and one email domain (SPF, DKIM, DMARC) and send you a PDF report: each problem, why it matters and how to fix it, by priority. One round of revisions to the report text. US$70, one-time.
+
+To ask, [open a request](https://github.com/akilhassane/website-checker-free/issues/new?title=Done-for-you+check). The request is public, so do not put passwords or private details in it. We agree how to pay before any work starts.
+
 ## Free edition limits
 
 - **3 pages per run**; further addresses are skipped.
