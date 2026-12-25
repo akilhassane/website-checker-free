@@ -1,0 +1,1 @@
+{ "name": "website-checker-free", "version": "1.0.0", "private": true, "type": "module", "license": "MIT", "engines": { "node": ">=22.15.0" }, "scripts": { "start": "node --use-system-ca src/main.js" }, "dependencies": { "cheerio": "^1.0.0" } }
